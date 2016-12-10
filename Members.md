@@ -10,4 +10,4 @@ sub leader：及川 杏里<br>
 
 RepositoryPath<br>
 https://github.com/keisuke07/SlangDict<br>
-Forakしてください
+Forkしてください
