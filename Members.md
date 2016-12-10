@@ -6,4 +6,8 @@ sub leader：及川 杏里<br>
 ゴ コウイン<br>
 ウー ツェン ウェイ<br>
 セーナーラタナ ナドゥンディ<br>
-ヤン ズユ
+ヤン ズユ<br>
+
+RepositoryPath<br>
+https://github.com/keisuke07/SlangDict<br>
+Forakしてください
