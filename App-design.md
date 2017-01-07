@@ -1,3 +1,7 @@
 # API 種類
-データ(slang)取得用<br>
-データ(slang)作成用<br>
+add<br>
+sign in<br>
+sign up<br>
+delete<br>
+edit<br>
+search<br>
