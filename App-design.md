@@ -1,36 +1,42 @@
 # API 種類
-### add<br>
-
-{word:<br>
- meaning:}<br>
-#### 返す値<br>
+### add
+word<br>
+meaning<br>
+#### 返す値
 {err: 0-1}
 
-### sign in<br>
-{user_id:<br>
- password:}<br>
-#### 返す値<br>
+### sign in
+user_id<br>
+password<br>
+#### 返す値
 {err: 0-1}
 
-### sign up<br>
-{user_id:<br>
- password:}<br>
-#### 返す値<br>
+### sign up
+user_id<br>
+password<br>
+#### 返す値
 {err: 0-1}
 
-### delete<br>
-{word:}<br>
-#### 返す値<br>
+### delete
+word<br>
+#### 返す値
 {err: 0-1}
 
-### edit<br>
-{word:<br>
- meaning:}<br>
-#### 返す値<br>
+### edit
+word<br>
+meaning<br>
+#### 返す値
 {err: 0-1}
 
-### search<br>
-{word:<br>
- meaning}<br>
-#### 返す値<br>
+### search
+word<br>
+meaning<br>
+offset<br>
+limit<br>
+#### 返す値
 {err: 0-1,response:[id,word,meaning,[id,word,meaning]]}
+
+### userSlang
+offset<br>
+limit<br>
+username<br>
