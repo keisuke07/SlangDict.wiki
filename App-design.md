@@ -1,17 +1,17 @@
 # API 種類
-### add
+## add
 word<br>
 meaning<br>
 #### 返す値
 {err: 0-1}
 
-### sign in
+## sign in
 user_id<br>
 password<br>
 #### 返す値
 {err: 0-1}
 
-### sign up
+## sign up
 user_id<br>
 password<br>
 #### 返す値
@@ -22,13 +22,13 @@ word<br>
 #### 返す値
 {err: 0-1}
 
-### edit
+## edit
 word<br>
 meaning<br>
 #### 返す値
 {err: 0-1}
 
-### search
+## search
 word<br>
 meaning<br>
 offset<br>
@@ -36,7 +36,7 @@ limit<br>
 #### 返す値
 {err: 0-1,response:[id,word,meaning,[id,word,meaning]]}
 
-### userSlang
+## userSlang
 offset<br>
 limit<br>
 username<br>
