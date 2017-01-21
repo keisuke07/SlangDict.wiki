@@ -56,5 +56,9 @@ meaning<br>
 #### 返す値
 err: 0-1<br>
 status:200(データなし),204(成功),404(失敗)
+
 ## favoritelist
 useid<br>
+#### 返す値
+err: 0-1<br>
+status:200(データなし),204(成功),404(失敗)
