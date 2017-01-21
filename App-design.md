@@ -44,7 +44,17 @@ limit<br>
 ## userSlang
 offset<br>
 limit<br>
-username<br>
+userid<br>
 #### 返す値
 err: 0-1<br>
 status:200(データなし),204(成功),404(失敗)
+
+## addfavorite
+author<br>
+word<br>
+meaning<br>
+#### 返す値
+err: 0-1<br>
+status:200(データなし),204(成功),404(失敗)
+## favoritelist
+useid<br>
